@@ -1,26 +1,28 @@
 # Analisis Keterlambatan Pengiriman & Profitabilitas
+![Dashboard](dashboard)
+## Project Overview
+Analisis data rantai pasok untuk mengevaluasi performa pengiriman, mengidentifikasi pola keterlambatan, serta memahami dampaknya terhadap penjualan dan profitabilitas perusahaan.
 
-Analisis Keterlamabatn & Profit .png
+## Objective
+Mengidentifikasi faktor dan wilayah dengan tingkat keterlambatan pengiriman tinggi sebagai dasar penentuan prioritas perbaikan operasional dan efisiensi distribusi.
 
-## Tujuan
-Mengidentifikasi keterlambatan pengiriman yang perlu diprioritaskan untuk diperbaiki.
+## Dataset
+DataCo Smart Supply Chain Dataset (Kaggle) — 180.519 baris data transaksi dan pengiriman.
 
-## Data
-DataCo Smart Supply Chain (Kaggle), 180.519 baris.
+## Tools & Technologies
+Microsoft Excel: Power Query, PivotTable, PivotChart, dan Data Model.
 
-## Tools
-Excel: Power Query, PivotTable, PivotChart, Data Model
+## Analysis Process
+1. **Data Preparation:** Membersihkan data, menangani ketidaksesuaian data, dan memilih variabel yang relevan menggunakan Power Query.
+2. **Data Analysis:** Mengolah data menggunakan PivotTable dan Data Model untuk menghitung KPI serta menganalisis keterlambatan berdasarkan kelas pengiriman dan wilayah geografis.
+3. **Data Visualization:** Mengembangkan dashboard interaktif menggunakan PivotChart untuk menyajikan performa pengiriman dan dampaknya terhadap penjualan.
 
-## Proses
-1. Membersihkan data dan memilih kolom yang relevan
-2. Menghitung KPI dan analisis dengan PivotTable
-3. Menyusun dashboard
+## Key Findings
+- Sebanyak **54,8% item berisiko mengalami keterlambatan**, dengan nilai penjualan terdampak mencapai **20,1 juta**.
+- Kelas pengiriman **First Class (95%)** dan **Second Class (77%)** menunjukkan tingkat keterlambatan tertinggi.
+- **Western Europe dan Central America** menjadi wilayah dengan nilai penjualan terdampak terbesar.
 
-## Temuan Utama
-- 54,8% item berisiko terlambat, dengan sales terdampak 20,1 juta
-- First Class (95%) dan Second Class (77%) paling sering terlambat
-- Western Europe dan Central America memiliki sales terdampak terbesar
-
-## Rekomendasi
-Meninjau target hari kirim dan kapasitas First Class serta Second Class,
-dengan prioritas di Western Europe dan Central America.
+## Business Recommendations
+- Mengevaluasi target waktu pengiriman dan kapasitas operasional pada layanan First Class dan Second Class.
+- Memprioritaskan evaluasi distribusi di Western Europe dan Central America berdasarkan besarnya nilai penjualan yang terdampak.
+- Memantau tingkat keterlambatan secara berkala untuk mendukung peningkatan ketepatan waktu pengiriman dan efisiensi rantai pasok.
