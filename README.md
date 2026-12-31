@@ -1,6 +1,6 @@
 # Analisis Keterlambatan Pengiriman & Profitabilitas
 
-![Dashboard](Analisis Keterlamabatn & Profit .png)
+Analisis Keterlamabatn & Profit .png
 
 ## Tujuan
 Mengidentifikasi keterlambatan pengiriman yang perlu diprioritaskan untuk diperbaiki.
